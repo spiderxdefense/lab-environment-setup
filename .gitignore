@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*.log
+*.pid
+*.db
+*.sqlite
+*.docx
+.obsidian/
+.DS_Store
+Thumbs.db
+*arya*
